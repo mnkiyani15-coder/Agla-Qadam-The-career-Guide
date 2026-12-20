@@ -24,17 +24,17 @@
 
 ## Team Members & Contributions
 
-1. **Ashwaq**
-   - Developed webpage structures using HTML.
-   - Organized website content and sections.
-   - Worked on navigation menus and connecting webpages.
+1. **Mahrukh Naeem Kiyani**
+   - Assisted in webpage development and integration.
+   - Checked navigation links, images, and website functionality.
+   - Participated in testing and final project organization.
 
 2. **Mashal Hadi**
    - Managed website styling using CSS.
    - Worked on colours, typography, layouts, and visual consistency.
    - Organized images and other website assets.
 
-3. **Mahrukh Naeem Kiyani**
-   - Assisted in webpage development and integration.
-   - Checked navigation links, images, and website functionality.
-   - Participated in testing and final project organization.
+3. **Ashwaq**
+   - Developed webpage structures using HTML.
+   - Organized website content and sections.
+   - Worked on navigation menus and connecting webpages.
